@@ -26,7 +26,7 @@
     "oxlint": "^1.61.0",
     "paseo-server-0154": "npm:@getpaseo/server@0.15.4",
     "react": "19.1.0",
-    "react-native": "0.81.5",
+    "react-native": "0.89.0",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "vitest": "^4.1.6",
